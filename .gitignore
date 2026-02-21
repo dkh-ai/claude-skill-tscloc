@@ -1,0 +1,12 @@
+.DS_Store
+*.m4a
+*.mp4
+*.mp3
+*.wav
+*.webm
+*.ogg
+*.flac
+*.mov
+__pycache__/
+*.pyc
+.env
